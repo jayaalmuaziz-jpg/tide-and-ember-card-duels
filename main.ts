@@ -11,6 +11,15 @@
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+//
+// This entry is Tide & Ember — Card Duels: an original dueling card game in a
+// single static page (game/index.html). Two keepers with 30 life summon
+// creatures from four suits (Ember, Tide, Grove, Gale) with mana, then attack
+// the rival's creatures or the rival keeper directly. Keywords Charge, Guard,
+// Drain, Surge and Blast, a rival AI at three difficulties, procedural SVG
+// card art, WebAudio sounds and particle bursts — fully offline, no assets.
+// The screenshots show the title screen, a mid-duel battle table with both
+// hands and boards, and the victory and defeat screens.
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
